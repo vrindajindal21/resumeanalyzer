@@ -5,8 +5,8 @@ Resume Analyzer Pro is a comprehensive, AI-powered desktop application built wit
 ## 📸 Screenshots
 
 <div align="center">
-  <img src="screenshots/image1.png" width="400" alt="Dashboard Overview">
-  <img src="screenshots/image2.png" width="400" alt="Analysis Results">
+  <img src="screenshots/image11.png" width="400" alt="Dashboard Overview">
+  <img src="screenshots/image4.png" width="400" alt="Analysis Results">
 </div>
 
 ## ✨ Key Features
