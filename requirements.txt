@@ -1,0 +1,12 @@
+docx2txt
+pdfplumber
+requests
+matplotlib
+pandas
+nltk
+spacy
+transformers
+sentence_transformers
+torch
+numpy
+scikit-learn
