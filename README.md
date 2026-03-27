@@ -2,7 +2,12 @@
 
 Resume Analyzer Pro is a comprehensive, AI-powered desktop application built with Python and Tkinter that helps job seekers optimize their resumes for Applicant Tracking Systems (ATS) and recruiters. It analyzes resumes in various formats (PDF, DOCX, TXT) and provides detailed feedback, scoring, and optimization recommendations.
 
-![Resume Analyzer Dashboard](https://github.com/vrindajindal21/resumeanalyzer/raw/main/screenshots/dashboard.png) *(Placeholder: Replace with actual screenshot if available)*
+## 📸 Screenshots
+
+<div align="center">
+  <img src="screenshots/image1.png" width="400" alt="Dashboard Overview">
+  <img src="screenshots/image2.png" width="400" alt="Analysis Results">
+</div>
 
 ## ✨ Key Features
 
